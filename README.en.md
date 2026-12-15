@@ -29,7 +29,7 @@ Testing a system you do not own requires the owner's formal authorization and pr
 Requires Python 3.11+. No external dependencies.
 
 ```bash
-git clone <this-repository>
+git clone https://github.com/IranVilacas/defensive-security-lab-scanner.git
 cd defensive-security-lab-scanner
 export PYTHONPATH=src          # or: pip install -e .
 

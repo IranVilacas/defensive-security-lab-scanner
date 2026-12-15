@@ -29,7 +29,7 @@ Se você precisa testar um sistema que não é seu, o caminho é autorização f
 Requer Python 3.11+. Sem dependências externas.
 
 ```bash
-git clone <este-repositorio>
+git clone https://github.com/IranVilacas/defensive-security-lab-scanner.git
 cd defensive-security-lab-scanner
 export PYTHONPATH=src          # ou: pip install -e .
 
