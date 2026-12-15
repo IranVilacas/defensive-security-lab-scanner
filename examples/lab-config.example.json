@@ -1,0 +1,1 @@
+{"allowed_hosts":["*"],"auth":{"password_min_length":6},"cors_origins":["*"],"debug":true,"secret_key":"changeme","session_cookie_secure":false,"verify_tls":false}

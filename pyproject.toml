@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defensive-security-lab-scanner"
+version = "0.1.0"
+description = "Defensive hardening audit for localhost / your own lab only (headers, config, logs, OWASP checklist)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+lab-scanner = "lab_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
