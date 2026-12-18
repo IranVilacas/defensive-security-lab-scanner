@@ -115,3 +115,12 @@ Os testes sobem um servidor HTTP efêmero em `127.0.0.1`, confirmam que o scan f
 ## Licença
 
 MIT — veja [LICENSE](LICENSE). Use somente em sistemas seus ou com autorização formal.
+
+---
+<!-- marca-iran-vilacas -->
+### ✦ Marca do autor
+
+**Iran Vilacas** — Analista de Desenvolvimento Jr. | Sistemas de Informação  
+[GitHub](https://github.com/IranVilacas) · [LinkedIn](https://www.linkedin.com/in/iran-vilacas-0ba99320a/) · Rio das Ostras/RJ, Brasil
+
+> Construído com curiosidade, código e persistência. — **Iran Vilacas**
